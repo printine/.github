@@ -103,3 +103,21 @@ Connect your applications to Printine's production and fulfillment infrastructur
 ---
 
 **You build the experience. We handle production and fulfillment.**
+
+## Related Developer Platforms
+
+### [HIOBuy](https://github.com/hiobuy)
+
+China sourcing and fulfillment infrastructure for developers,
+AI builders, and e-commerce businesses.
+
+Access Chinese marketplaces including Taobao, 1688, Weidian,
+and POIZON through APIs, with integrated procurement,
+warehousing, quality inspection, and international shipping.
+
+Explore open-source storefronts, mobile applications,
+and practical API integration examples.
+
+- [Official Website](https://hiobuy.com)
+- [Developer Platform](https://developers.hiobuy.com)
+- [GitHub & Open Source](https://github.com/hiobuy)
