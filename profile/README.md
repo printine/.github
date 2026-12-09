@@ -8,6 +8,19 @@ From product design SDKs and APIs to complete open-source web and mobile commerc
 
 [Developer Platform](https://printine.dev) · [Official Website](https://printine.com) · [Shopify App](https://apps.shopify.com/printine-1)
 
+## Introducing Printine
+
+Discover how Printine helps developers and businesses build print-on-demand applications with product design SDKs, APIs, on-demand manufacturing, and global fulfillment.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=l4MQ0x-TC4w">
+    <img src="./assets/printine-introduction.webp" alt="Play Introducing Printine on YouTube" width="800">
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=l4MQ0x-TC4w">Watch on YouTube</a>
+</p>
+
 ## Open Source Solutions
 
 Start your own print-on-demand business without building everything from scratch. Explore our complete, open-source commerce solutions powered by Printine.
